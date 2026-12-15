@@ -49,6 +49,9 @@ colSums(is.na(Indicators_of_Anxiety_or_Depression_Based_on_Reported_Frequency_of
 
 
 
+<img width="4800" height="2600" alt="image" src="https://github.com/user-attachments/assets/bb2cd8db-5cb5-4880-97e9-089929470d87" />
+
+
 <img width="3300" height="1200" alt="image" src="https://github.com/user-attachments/assets/1a18c7b5-eb84-444d-a5e3-1e4815f2ecfc" />
 
 
