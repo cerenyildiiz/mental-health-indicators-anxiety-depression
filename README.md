@@ -47,6 +47,7 @@ indicators <- Indicators_of_Anxiety_or_Depression_Based_on_Reported_Frequency_of
 colSums(is.na(Indicators_of_Anxiety_or_Depression_Based_on_Reported_Frequency_of_Symptoms_During_Last_7_Days))
 ```
 
+<img width="3600" height="2360" alt="image" src="https://github.com/user-attachments/assets/f25122ec-e502-4811-ba2d-a39ac898b8ad" />
 
 
 <img width="4800" height="2600" alt="image" src="https://github.com/user-attachments/assets/bb2cd8db-5cb5-4880-97e9-089929470d87" />
